@@ -6,4 +6,4 @@ Welcome to the WePost wiki!
 * [Sample State](https://github.com/Tians97/Wedium/wiki/sample-state)
 * [Frontend Routes and Components](https://github.com/Tians97/Wedium/wiki/frontend-routes-and-components)
 * [Backend Routes](https://github.com/Tians97/Wedium/wiki/backend-routes)
-* [Live Page]()
+* [Live Page](https://medium-wepost.herokuapp.com/)
